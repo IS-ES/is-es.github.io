@@ -143,7 +143,7 @@
     }), {threshold: .15});
     all('.draw, .phases').forEach(el => seen.observe(el));
   }
-  // The opening rolls slowly through every credential: the client, the result and a link to it.
+  // The opening rolls slowly through every credential: the client, what we did and a link to it.
   // It waits while the pointer or keyboard focus is on it, when it is out of view and when its pause button is pressed.
   // Under reduced motion it stands still and is turned by hand.
   const reel = $('#reel');
@@ -172,7 +172,7 @@
     const slides = order.map(c => {
       const a = el('a', 'hero-caption'), text = el('span'), small = el('small');
       a.href = '#' + c.id;
-      small.append(el('em', '', c.querySelector('.result .key').textContent), c.dataset.name);
+      small.append(el('em', '', 'Client'), c.dataset.client);
       text.append(small, el('strong', '', c.querySelector('.result p:not(.key)').textContent));
       a.append(text, arrow.cloneNode(true));
       return a;
@@ -221,6 +221,7 @@
     next.addEventListener('click', () => show(at + 1));
     play.addEventListener('click', () => {
       const held = reel.classList.toggle('hold');
+      reel.closest('.hero').classList.toggle('held', held);
       play.setAttribute('aria-label', held ? 'Resume the rolling credentials' : 'Pause the rolling credentials');
       announce();
     });

@@ -694,3 +694,19 @@ a.hero-caption{color:inherit;text-decoration:none}
 }
 @media(prefers-reduced-motion:reduce){.reel-play,.reel-bar{display:none!important}}
 @media print{.reel-ctl{display:none}}
+
+/* ---- Draft 6: the title is the five disciplines, set as five sources of the ribbon ---- */
+.hero h1.five{position:relative;display:grid;gap:.16em;font-size:clamp(25px,2.85vw,39px);line-height:1.14;letter-spacing:-.042em;font-weight:650;margin:0 0 .75em}
+.five span{display:block;position:relative;padding-left:1.05em;white-space:nowrap}
+.five span:before{content:"";position:absolute;left:0;top:50%;width:.44em;height:.44em;margin-top:-.22em;box-sizing:border-box;border:.065em solid var(--accent-l);border-radius:50%;background:radial-gradient(circle,#FFAB85 0 34%,var(--ink) 38%)}
+.hero h1.five:before{content:"";position:absolute;left:calc(.22em - .5px);top:.6em;bottom:.6em;width:1px;background:var(--ink-line)}
+@media(max-width:920px){.hero h1.five{font-size:clamp(27px,4.6vw,40px)}}
+@media(max-width:740px){.hero h1.five{font-size:clamp(20px,6.3vw,34px)}}
+/* one discipline at a time is lit; the others stay readable */
+@media(prefers-reduced-motion:no-preference){
+ .js .five span{color:#9299C6;animation:lit 15s linear infinite;animation-delay:calc(var(--i)*3s)}
+ .js .five span:before{border-color:#7C83B8;background:var(--ink);animation:litdot 15s linear infinite;animation-delay:calc(var(--i)*3s)}
+ .hero.held .five span,.hero.held .five span:before{animation-play-state:paused}
+ @keyframes lit{0%{color:#9299C6}3%,20%{color:var(--paper)}24%,100%{color:#9299C6}}
+ @keyframes litdot{0%{border-color:#7C83B8;background-color:var(--ink);box-shadow:none}3%,20%{border-color:var(--accent-l);background-color:var(--accent);box-shadow:0 0 0 .14em rgba(255,138,100,.22)}24%,100%{border-color:#7C83B8;background-color:var(--ink);box-shadow:none}}
+}

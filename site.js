@@ -182,6 +182,7 @@
       if (logos[i].firstChild) return;
       const logo = order[i].querySelector('.chip').firstElementChild.cloneNode(true);
       logo.removeAttribute('loading');
+      if (logo.dataset && logo.dataset.tile) { logo.src = logo.dataset.tile; logo.removeAttribute('width'); logo.removeAttribute('height'); }
       logos[i].append(logo);
     };
     const button = (cls, label, ...icons) => {

@@ -720,3 +720,30 @@ a.hero-caption{color:inherit;text-decoration:none}
 .pair.two .logos{grid-template-columns:repeat(3,1fr)}
 @media (max-width:1000px){.pair.two{gap:24px}}
 @media (max-width:560px){.groups.few ul{grid-template-columns:repeat(2,1fr)}.pair.two .logos{grid-template-columns:repeat(3,1fr)}}
+
+/* draft 9: confidential groups, standards, four partners */
+.txtlogo.conf{display:grid;justify-items:center;gap:3px;color:var(--soft);font-size:13px;letter-spacing:0}
+.txtlogo.conf svg{width:24px;height:24px;margin:0;fill:none;stroke:var(--accent-d);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chip .txtlogo.conf{grid-auto-flow:column;align-items:center;gap:7px;padding:7px 12px 7px 9px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.chip .txtlogo.conf svg{width:18px;height:18px}
+#tiles .txtlogo.conf{color:var(--ink);line-height:1.2}
+.reel-logo .txtlogo.conf{grid-auto-flow:row;font-size:11px;font-size:11cqw;gap:3cqw;padding:0;border:0;background:none;color:var(--ink)}
+.reel-logo .txtlogo.conf svg{width:17cqw;height:17cqw}
+.cred .tag{min-width:0}
+.confnote{display:flex;align-items:center;gap:10px;margin-top:22px;color:var(--soft);font-size:16px}
+.confnote svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--accent-d);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.confnote a{color:var(--ink);font-weight:600}
+.stds{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.stds .key{font-size:16px;margin-bottom:12px}
+.stds .logos+.key{margin-top:26px}
+.logos.std{grid-template-columns:repeat(6,1fr)}
+.logos.std li{min-height:84px;border:1px solid var(--mist)}
+.logos.std img{max-height:50px;max-width:min(100%,150px)}
+.logos.std .txtlogo{font-size:16px}
+.logos.std .txtlogo small{display:block;margin-top:4px;font:500 12px/1.25 var(--body);letter-spacing:0;color:var(--soft)}
+.pair.four-p{gap:30px 44px;align-items:stretch}
+.pair.four-p .lg img{max-width:min(100%,210px)}
+.pair.four-p .partner{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+@media (max-width:1000px){.logos.std{grid-template-columns:repeat(4,1fr)}.pair.four-p{grid-template-columns:1fr;gap:20px}.pair.four-p .partner{grid-template-columns:minmax(200px,32%) 1fr}}
+@media (max-width:560px){.logos.std,.split .logos.std{grid-template-columns:repeat(3,1fr)}.logos.std li{min-height:66px}.logos.std img{max-height:40px}.logos.std .txtlogo{font-size:13px}.logos.std .txtlogo small{font-size:10.5px}
+ .pair.four-p .partner{grid-template-columns:1fr;gap:10px}.pair.four-p{gap:26px}.confnote{align-items:flex-start;font-size:15.5px}.chip .txtlogo.conf{font-size:12px}}

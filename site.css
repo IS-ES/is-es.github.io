@@ -710,3 +710,13 @@ a.hero-caption{color:inherit;text-decoration:none}
  @keyframes lit{0%{color:#9299C6}3%,20%{color:var(--paper)}24%,100%{color:#9299C6}}
  @keyframes litdot{0%{border-color:#7C83B8;background-color:var(--ink);box-shadow:none}3%,20%{border-color:var(--accent-l);background-color:var(--accent);box-shadow:0 0 0 .14em rgba(255,138,100,.22)}24%,100%{border-color:#7C83B8;background-color:var(--ink);box-shadow:none}}
 }
+
+/* draft 8: fewer clients and partners */
+.groups.few{display:block}
+.groups.few ul{grid-template-columns:repeat(6,1fr)}
+@media (max-width:1000px){.groups.few ul{grid-template-columns:repeat(3,1fr)}}
+.pair.two{align-items:stretch;gap:34px}
+.pair.two .techp .cap{margin-top:0}
+.pair.two .logos{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1000px){.pair.two{gap:24px}}
+@media (max-width:560px){.groups.few ul{grid-template-columns:repeat(2,1fr)}.pair.two .logos{grid-template-columns:repeat(3,1fr)}}

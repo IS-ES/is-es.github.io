@@ -167,7 +167,7 @@
       svg.append(path);
       return svg;
     };
-    const first = Math.max(0, cases.findIndex(c => c.id === 'c-rta'));
+    const first = Math.max(0, cases.findIndex(c => c.id === 'c-dmt'));
     const order = cases.slice(first).concat(cases.slice(0, first));
     const slides = order.map(c => {
       const a = el('a', 'hero-caption'), text = el('span'), small = el('small');

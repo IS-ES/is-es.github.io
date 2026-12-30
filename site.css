@@ -683,8 +683,8 @@ a.hero-caption{color:inherit;text-decoration:none}
  .reel-logo.on{transform:none;transition:opacity .6s .2s,transform .6s .2s,visibility 0s}
  /* each new credential sends one pass of light along the ribbons */
  .reel.live .spark{animation:none}
- .reel.live .pulse .spark{animation:travel 3.2s linear 1;animation-delay:calc(var(--i)*.13s)}
- .reel.run .reel-bar i{animation:reelfill 7s linear forwards}
+ .reel.live .pulse .spark{animation:travel 2.8s linear 1;animation-delay:calc(var(--i)*.13s)}
+ .reel.run .reel-bar i{animation:reelfill 4.5s linear forwards}
  .reel.hold .reel-bar i,.reel.away .reel-bar i{animation-play-state:paused}
  .reel:has(:focus-visible) .reel-bar i{animation-play-state:paused}
  @keyframes reelfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
